@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Salam Dairy Farm</title>
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="log.jpg" alt="Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-script">Salam Dairy Farm</span>
+                    <span class="logo-subtext">and food products</span>
+                </div>
+            </div>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="salam_dairy.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Our Product</a></li>
+                <li><a href="qa.html" class="nav-link">Q&A</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="#" class="nav-link"><i class="fas fa-lock"
+                            style="font-size: 0.8em; margin-right:4px;"></i>Admin</a></li>
+                <li><a href="cart.html" class="nav-link"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                <li><a href="login.html" class="nav-link">Login</a></li>
+                <li><a href="#" class="nav-link"><i class="fas fa-search" style="font-size: 1.2rem;"></i></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <!-- Left Side / Artwork -->
+            <div class="hero-art-container">
+                <img src="image2.png" alt="Mandala Art" class="mandala-img">
+            </div>
+
+            <!-- Right Side / Content -->
+            <div class="hero-content">
+                <div class="title-block">
+                    <h1 class="welcome-text">Welcome to</h1>
+                    <div class="brand-text">
+                        <div class="line1">Salam Dairy Farm</div>
+                        <div class="line2">and</div>
+                        <div class="line3">food products</div>
+                    </div>
+                </div>
+
+                <ul class="feature-list">
+                    <li><span class="dot"></span>
+                        <div>Farm-Fresh: Directly sourced from our well-maintained farms.</div>
+                    </li>
+                    <li><span class="dot"></span>
+                        <div>100% Pure: No additives or harmful chemicals.</div>
+                    </li>
+                    <li><span class="dot"></span>
+                        <div>High Nutrition: Packed with the natural nutrients your family deserves.</div>
+                    </li>
+                </ul>
+
+                <div class="btn-container">
+                    <a href="#" class="shop-now-btn">
+                        <i class="fas fa-shopping-bag"></i> SHOP NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Features Bar -->
+    <section class="bottom-features">
+        <div class="feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>HIGH QUALITY</span>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-shield-alt"></i>
+            <span>HYGIENIC</span>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-certificate"></i>
+            <span>100% HALAL</span>
+        </div>
+    </section>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        mobileMenu.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = mobileMenu.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+
+</html>

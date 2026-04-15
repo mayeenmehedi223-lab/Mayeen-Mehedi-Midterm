@@ -1,0 +1,349 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #444;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+/* Navbar exactly like the image */
+.navbar {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    height: 70px;
+    width: auto;
+    object-fit: contain;
+    /* Force any off-white background in the JPEG to pure white so multiply makes it 100% transparent */
+    filter: brightness(1.05) contrast(1.1);
+    mix-blend-mode: multiply;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-script {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8rem;
+    color: #b88d22;
+    line-height: 1;
+}
+
+.logo-subtext {
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: #333;
+    text-transform: uppercase;
+    margin-top: 2px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 2.2rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.95rem;
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: all 0.4s ease;
+    padding-bottom: 5px;
+    border-bottom: 1px solid transparent;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #b88d22;
+    border-bottom: 1px solid #b88d22;
+    text-shadow: 0 0 10px rgba(184, 141, 34, 0.2);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.8rem;
+    color: #333;
+    cursor: pointer;
+}
+
+/* Hero Section to match original */
+.hero {
+    /* Smooth gold gradient from the original reference */
+    background: linear-gradient(135deg, #463300 0%, #aa8016 30%, #dfb536 50%, #aa8016 80%, #463300 100%);
+    position: relative;
+    overflow: hidden;
+    min-height: calc(100vh - 91px);
+    display: flex;
+    align-items: center;
+}
+
+.hero-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    /* Make sure no position/z-index is here so the child mix-blend-mode blends with the hero background */
+}
+
+/* Mandala Art */
+.hero-art-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 550px;
+}
+
+.mandala-img {
+    width: 100%;
+    height: auto;
+    /* This removes the white background from the image completely making it transparent over the gold */
+    mix-blend-mode: multiply;
+}
+
+/* Content */
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    padding-left: 5%;
+}
+
+.title-block {
+    margin-bottom: 2rem;
+    text-align: center;
+    max-width: 500px;
+}
+
+.welcome-text {
+    font-family: 'Cinzel', serif;
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.brand-text {
+    margin-top: -10px;
+}
+
+.line1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4.5rem;
+    font-weight: 400;
+}
+
+.line2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    font-style: italic;
+    margin: -5px 0;
+}
+
+.line3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+}
+
+/* Features List */
+.feature-list {
+    list-style: none;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: 20px;
+}
+
+.feature-list li {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 300;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    line-height: 1.5;
+    color: #fff;
+    opacity: 0.95;
+}
+
+.feature-list li .dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background-color: #fff;
+    border-radius: 50%;
+    margin-top: 8px;
+    flex-shrink: 0;
+}
+
+/* Button */
+.btn-container {
+    display: flex;
+    justify-content: flex-end;
+    max-width: 500px;
+    padding-right: 20px;
+}
+
+.shop-now-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 1rem 2.8rem;
+    font-family: 'Cinzel', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #111;
+    background: linear-gradient(135deg, #f3e5ab 0%, #dfb536 50%, #b88d22 100%);
+    border: 1px solid #ffebba;
+    border-radius: 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 30px rgba(184, 141, 34, 0.4), inset 0 0 10px rgba(255, 255, 255, 0.4);
+}
+
+.shop-now-btn:hover {
+    transform: translateY(-5px) scale(1.02);
+    background: linear-gradient(135deg, #dfb536 0%, #c19627 50%, #b88d22 100%);
+    color: #fff;
+    box-shadow: 0 15px 40px rgba(184, 141, 34, 0.5), inset 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+/* Bottom Features */
+.bottom-features {
+    background: linear-gradient(to right, #faf8f5, #fff, #faf8f5);
+    padding: 2.5rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+    border-top: 1px solid #eaddb3;
+    box-shadow: inset 0 5px 15px rgba(0,0,0,0.02);
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #2c2c2c;
+    letter-spacing: 1.5px;
+    text-shadow: 0 1px 1px rgba(255,255,255,0.8);
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-3px);
+}
+
+.feature-item i {
+    color: #b88d22;
+    font-size: 1.5rem;
+}
+
+.halal-icon {
+    display: none;
+}
+
+
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+    .nav-menu { gap: 1rem; }
+    
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 3rem;
+    }
+    
+    .hero-content {
+        padding-left: 0;
+        align-items: center;
+    }
+    
+    .feature-list {
+        margin-left: 0;
+        text-align: left;
+    }
+    
+    .btn-container {
+        justify-content: center;
+        padding-right: 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .menu-toggle { display: block; }
+    
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: -100%;
+        width: 100%;
+        background: #fff;
+        flex-direction: column;
+        padding: 2rem 0;
+        border-top: 1px solid #eee;
+        transition: 0.3s ease-in-out;
+    }
+
+    .nav-menu.active { left: 0; }
+    
+    .bottom-features {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+    }
+
+    .welcome-text { font-size: 2.2rem; }
+    .line1 { font-size: 3.5rem; }
+    .line2 { font-size: 1.5rem; }
+    .line3 { font-size: 3.2rem; }
+    
+    .hero-art-container {
+        max-width: 350px;
+    }
+}
